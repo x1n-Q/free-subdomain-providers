@@ -48,6 +48,7 @@ For more info about the other options check out the [original repo](https://gith
    | [thedev.id](https://upset.dev/thedev.id/) |  Allows a free yourname.thedev.id subdomain for your personal site or project | fsp | ✅  |
    | [is-a.dev](https://is-a.dev) |  allows developers to get a .is-a.dev subdomain for their personal websites | fsp | ✅  |
    | [is-a-good.dev](https://is-a-good.dev/) |  free subdomains for developers  | fsp | ✅  |
+   | [linkora.top](https://linkora.top) | Free developer subdomains, 3 free hostnames per account, no card required. Pools: nx1.lol, nx2.lol, 6seven.site, ix1.lat, x1n.lat, devly.cyou, codely.bond, devpage.cv, view-my.cv. Connect via CNAME, A/AAAA, or managed Cloudflare Tunnel to Vercel, GitHub Pages, Netlify, Fly.io, Render, Railway, a VPS, or localhost | fsp | ✅  |
    | [js.cool](https://js.cool/en/) |  free subdomains for open source projects | fsp | ✅  |
    | [ngo.us](https://nic.ngo.us) |  dedicated to legitimate nonprofit organizations and public online presences | fsp | ✅  |
    | [azote.org](https://azote.org)|  free subdomains, asso.st, fr.nf , ze.cx, infos.st | fsp | ✅  |
